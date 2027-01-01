@@ -14,6 +14,7 @@ export type Work = {
     subImageDescription: string[];
     githublink: string;
     movielink: string;
+    playlink?: string; // ブラウザで遊べるURL
     detaillink: string[];
     abst: string;
     category:string[]
@@ -156,6 +157,24 @@ export type Work = {
       detaillink: [""],
       abst: "数独・nクイーン問題を命題論理を用いて解く。",
       category: ["Python"]
+    },
+    {
+      id: "9",
+      title: "ピックルボール",
+      description: "ブラウザで遊べる、3Dのピックルボールゲーム。シングルスで、CPU対戦と、ルームコードを使ったオンライン対戦ができる。スマホ(横向き)とPCに対応している。",
+      motivation: "",
+      implementation: "ボールの飛行・バウンド・回転は、Unityの物理エンジンを使わず自前で計算している。打球の強さから落とす深さを決め、そこに届く速さと向きを逆算することで、コートのどこからでも狙った深さに打てるようにした。\nオンライン対戦にはPhoton Fusion 2を用いた。ボールの動きは送らず、打球の入力だけを送って、それぞれの端末で同じ軌道を計算している。",
+      difficulty: "",
+      discussion: "",
+      imageSrc: ["/works/pickleball/title.png"],
+      subImageSrc: ["/works/pickleball/match.png"],
+      subImageDescription: ["試合画面"],
+      githublink : "",
+      movielink : "",
+      playlink: "https://yakicity.github.io/pickleball-web/",
+      detaillink: [""],
+      abst: "ブラウザで遊べる3Dのピックルボールゲーム。CPU対戦とオンライン対戦ができる。",
+      category: ["Unity","C#","Photon Fusion"]
     },
   ];
 
